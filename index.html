@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Margareta & Yoga</title>
+    
+    <!-- Meta Tags SEO & OpenGraph -->
+    <meta name="description" content="Undangan Pernikahan Suci Margareta Layla Pratiwi & Yoga Pamungkas. Mohon doa restu dan kehadirannya.">
+    <meta property="og:title" content="Undangan Pernikahan Margareta & Yoga">
+    <meta property="og:description" content="Pernikahan Margareta & Yoga - Sabtu, 17 Oktober 2026">
+    <meta property="og:image" content="assets/prewed1.png">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Element: Kebo Giro Gamelan Javanese Music -->
+    <audio id="bg-music" loop>
+        <source src="https://archive.org/download/indonesia-1969-the-jasmine-isle-javanese-gamelan-music-nonesuch-new-blp-cr-02/Indonesia%20%281969%29%20-%20The%20Jasmine%20Isle%2C%20Javanese%20Gamelan%20Music%20Nonesuch%20NEW%20%28BLP%29-cr-09.mp3" type="audio/mp3">
+        Browser Anda tidak mendukung pemutar musik HTML5.
+    </audio>
+
+    <!-- Floating Audio Control Disk -->
+    <button id="music-btn" class="music-controller" aria-label="Toggle Background Music">
+        <div class="disc-wrapper">
+            <img src="https://cdn-icons-png.flaticon.com/512/860/860168.png" alt="Gamelan / Vinyl" class="disc-img">
+            <div class="play-icon-overlay">
+                <i id="music-icon" class="fa-solid fa-play"></i>
+            </div>
+        </div>
+    </button>
+
+    <!-- COVER / DIGITAL ENVELOPE OVERLAY -->
+    <div id="cover-overlay" class="cover-container">
+        <div class="cover-batik-bg"></div>
+        <div class="cover-content">
+            <!-- Elegant Javanese SVG Gunungan -->
+            <div class="gunungan-wrapper fade-in-up">
+                <svg viewBox="0 0 100 130" class="gunungan-svg">
+                    <defs>
+                        <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#AA7C11" />
+                            <stop offset="30%" stop-color="#D4AF37" />
+                            <stop offset="50%" stop-color="#FFDF73" />
+                            <stop offset="70%" stop-color="#D4AF37" />
+                            <stop offset="100%" stop-color="#AA7C11" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Symmetric Javanese Gunungan Shape -->
+                    <path d="M 50,5 
+                             C 42,20 28,45 22,65 
+                             C 16,85 14,105 15,120
+                             L 85,120
+                             C 86,105 84,85 78,65 
+                             C 72,45 58,20 50,5 Z" 
+                          fill="url(#gold-gradient)" opacity="0.15" />
+                    <!-- Detailed Gold Strokework -->
+                    <path d="M 50,5 
+                             C 44,22 30,47 24,67 
+                             C 18,87 16,106 17,120
+                             L 83,120
+                             C 84,106 82,87 76,67 
+                             C 70,47 56,22 50,5 Z" 
+                          fill="none" stroke="url(#gold-gradient)" stroke-width="2" />
+                    <!-- Inside Trunk structure -->
+                    <line x1="50" y1="120" x2="50" y2="40" stroke="url(#gold-gradient)" stroke-width="2.5" />
+                    <!-- Branches / Tree of Life Patterns -->
+                    <path d="M 50,100 C 40,95 35,90 30,85 C 35,80 45,85 50,90" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <path d="M 50,100 C 60,95 65,90 70,85 C 65,80 55,85 50,90" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <path d="M 50,80 C 38,75 32,68 26,60 C 32,55 42,62 50,70" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <path d="M 50,80 C 62,75 68,68 74,60 C 68,55 58,62 50,70" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <path d="M 50,60 C 40,53 36,45 32,38 C 38,35 44,43 50,50" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <path d="M 50,60 C 60,53 64,45 68,38 C 62,35 56,43 50,50" fill="none" stroke="url(#gold-gradient)" stroke-width="1.5" />
+                    <!-- Wings on base -->
+                    <path d="M 30,120 C 30,110 40,105 50,110 C 60,105 70,110 70,120" fill="none" stroke="url(#gold-gradient)" stroke-width="2" />
+                    <!-- Outer Decorative Spikes -->
+                    <path d="M 50,5 L 50,0" stroke="url(#gold-gradient)" stroke-width="2" />
+                </svg>
+            </div>
+            
+            <span class="cover-subtitle fade-in-up delay-1">SERAT ULEM • UNDANGAN PERNIKAHAN</span>
+            <h1 class="cover-title fade-in-up delay-2">Margareta & Yoga</h1>
+            
+            <div class="guest-card fade-in-up delay-3">
+                <p class="guest-label">Katur dhumateng Bapak/Ibu/Sederek:</p>
+                <h3 id="guest-name" class="guest-name">Tamu Undangan</h3>
+                <p class="guest-note">*Mohon maaf bila ada kesalahan penulisan nama/gelar</p>
+            </div>
+            
+            <button id="open-invitation-btn" class="btn btn-gold fade-in-up delay-4">
+                <i class="fa-open fa-solid fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN APP CONTENT (Hidden scroll initially until unlocked) -->
+    <main id="main-content" class="main-content-hidden">
+        
+        <!-- HERO / HOME SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="batik-overlay"></div>
+            <div class="section-container text-center">
+                <div class="ornament-top"><i class="fa-solid fa-seedling"></i></div>
+                <h2 class="hero-salutation">Serat Ulem</h2>
+                <h3 class="hero-arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</h3>
+                <p class="hero-intro text-italic">
+                    Assalamu’alaikum Warahmatullahi Wabarakatuh
+                </p>
+                <p class="hero-p">
+                    Kanthi peparing rahmat saha hidayahipun Gusti Ingkang Maha Agung, kulo serat ulem menika minangka tanda pakurmatan kagem ngaturi kerawuhan panjenengan ing adicara pawiwahan kito:
+                </p>
+                
+                <h1 class="wedding-names">Margareta & Yoga</h1>
+                
+                <p class="wedding-date">Sabtu, 17 Oktober 2026</p>
+                
+                <!-- Countdown Box -->
+                <div id="countdown" class="countdown-container">
+                    <div class="countdown-item">
+                        <span id="days" class="time-num">00</span>
+                        <span class="time-label">Dino (Hari)</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours" class="time-num">00</span>
+                        <span class="time-label">Jam</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes" class="time-num">00</span>
+                        <span class="time-label">Menit</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds" class="time-num">00</span>
+                        <span class="time-label">Detik</span>
+                    </div>
+                </div>
+
+                <div class="scroll-down-indicator">
+                    <p>Gulir ke Bawah</p>
+                    <i class="fa-solid fa-chevron-down bounce"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- BRIDE & GROOM PROFILE SECTION -->
+        <section id="mempelai" class="mempelai-section">
+            <div class="section-container">
+                
+                <!-- Beautiful Quran Quote Card -->
+                <div class="quote-card text-center" data-aos="fade-up">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p class="quote-text">
+                        "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+                    </p>
+                    <span class="quote-author">Ar-Rum: 21</span>
+                </div>
+
+                <!-- Bride and Groom Rows -->
+                <div class="profiles-wrapper">
+                    
+                    <!-- Bride Profile -->
+                    <div class="profile-card text-center" data-aos="fade-right">
+                        <div class="profile-img-frame">
+                            <div class="profile-border-accent"></div>
+                            <!-- Inline styled Javanese profile silhouette / symbol placeholder if image is loaded via CSS or dynamic elements -->
+                            <div class="profile-avatar bride-avatar">
+                                <i class="fa-solid fa-venus icon-avatar"></i>
+                            </div>
+                        </div>
+                        <h2 class="profile-name">Margareta Layla Pratiwi, S.E.</h2>
+                        <p class="profile-desc text-italic">Putri Pambajeng (Pertama) dari Bapak Heru Susanto & Ibu Sri Rahayu</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram Margareta" class="social-icon"><i class="fa-brands fa-instagram"></i> @margareta_layla</a>
+                        </div>
+                    </div>
+
+                    <div class="javanese-and text-center">
+                        <span class="and-symbol">&</span>
+                        <p class="and-text">kaliyan</p>
+                    </div>
+
+                    <!-- Groom Profile -->
+                    <div class="profile-card text-center" data-aos="fade-left">
+                        <div class="profile-img-frame">
+                            <div class="profile-border-accent"></div>
+                            <div class="profile-avatar groom-avatar">
+                                <i class="fa-solid fa-mars icon-avatar"></i>
+                            </div>
+                        </div>
+                        <h2 class="profile-name">Yoga Pamungkas, S.Kom.</h2>
+                        <p class="profile-desc text-italic">Putra Ragil (Terakhir) dari Bapak Bambang Prasetyo & Ibu Wahyu Lestari</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram Yoga" class="social-icon"><i class="fa-brands fa-instagram"></i> @yoga_pamungkas</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- WEDDING TIMELINE / SCHEDULE -->
+        <section id="acara" class="acara-section">
+            <div class="batik-overlay-dark"></div>
+            <div class="section-container">
+                <h2 class="section-title text-center">Adicara (Acara)</h2>
+                <div class="gold-divider-wrap">
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="events-grid">
+                    
+                    <!-- Card 1: Akad -->
+                    <div class="event-card text-center" data-aos="zoom-in">
+                        <div class="event-header">
+                            <i class="fa-solid fa-hands-holding-child event-icon"></i>
+                            <h3>Adicara Akad Nikah</h3>
+                        </div>
+                        <div class="event-body">
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <p><strong>Sabtu, 17 Oktober 2026</strong></p>
+                            </div>
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>Tabuh 08.00 WIB - Selesai</p>
+                            </div>
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <p>
+                                    <strong>Masjid Jami Pangeran Diponegoro</strong><br>
+                                    Taman Mini Indonesia Indah (TMII), Jakarta Timur
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Resepsi -->
+                    <div class="event-card text-center" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="event-header">
+                            <i class="fa-solid fa-champagne-glasses event-icon"></i>
+                            <h3>Adicara Resepsi</h3>
+                        </div>
+                        <div class="event-body">
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <p><strong>Sabtu, 17 Oktober 2026</strong></p>
+                            </div>
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>Tabuh 11.00 - 14.00 WIB</p>
+                            </div>
+                            <div class="event-info-item">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <p>
+                                    <strong>Gedung Sasana Kriya (Grand Ballroom)</strong><br>
+                                    Taman Mini Indonesia Indah (TMII), Jakarta Timur
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Google Maps & Calendar Widget -->
+                <div class="action-buttons-wrapper text-center" data-aos="fade-up">
+                    <a href="https://maps.app.goo.gl/dummyLocationTMII" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold">
+                        <i class="fa-solid fa-location-arrow"></i> Petunjuk Arah Google Maps
+                    </a>
+                    <button id="add-calendar-btn" class="btn btn-gold">
+                        <i class="fa-solid fa-calendar-plus"></i> Simpan Tanggal (Google Calendar)
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PHOTO GALLERY SECTION -->
+        <section id="galeri" class="galeri-section">
+            <div class="section-container">
+                <h2 class="section-title text-center">Moment Karahayuan (Galeri)</h2>
+                <div class="gold-divider-wrap">
+                    <div class="gold-divider"></div>
+                </div>
+                <p class="section-intro text-center">Koleksi foto kenangan indah pra-pernikahan (prewedding) kami:</p>
+
+                <!-- Grid Galeri -->
+                <div class="gallery-grid">
+                    <div class="gallery-item-wrapper" data-aos="fade-up">
+                        <div class="gallery-card">
+                            <img src="assets/prewed1.png" alt="Margareta & Yoga Prewedding Photo 1" class="gallery-img" data-index="0">
+                            <div class="gallery-hover-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-wrapper" data-aos="fade-up" data-aos-delay="100">
+                        <div class="gallery-card">
+                            <img src="assets/prewed2.png" alt="Margareta & Yoga Prewedding Photo 2" class="gallery-img" data-index="1">
+                            <div class="gallery-hover-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-wrapper" data-aos="fade-up" data-aos-delay="200">
+                        <div class="gallery-card">
+                            <img src="assets/prewed3.png" alt="Margareta & Yoga Prewedding Photo 3" class="gallery-img" data-index="2">
+                            <div class="gallery-hover-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & GUESTBOOK SECTION -->
+        <section id="rsvp-section" class="rsvp-section">
+            <div class="batik-overlay"></div>
+            <div class="section-container">
+                <h2 class="section-title text-center">Konfirmasi Kehadiran & Ucapan</h2>
+                <div class="gold-divider-wrap">
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="rsvp-grid">
+                    
+                    <!-- Left: RSVP Form Card -->
+                    <div class="rsvp-card" data-aos="fade-right">
+                        <h3><i class="fa-solid fa-pen-to-square"></i> RSVP Form</h3>
+                        <p class="card-subtitle">Silakan isi formulir di bawah ini untuk konfirmasi kehadiran Anda:</p>
+                        
+                        <form id="rsvp-form" class="rsvp-form">
+                            <div class="form-group">
+                                <label for="form-name">Nama Lengkap</label>
+                                <input type="text" id="form-name" placeholder="Masukkan nama Anda..." required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-status">Konfirmasi Kehadiran</label>
+                                <select id="form-status" required>
+                                    <option value="" disabled selected>-- Pilih Kehadiran --</option>
+                                    <option value="Hadir">Yayah/Hadir (Ya, Saya akan hadir)</option>
+                                    <option value="Tidak Hadir">Mboten/Tidak Hadir (Maaf, Saya berhalangan)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group" id="guest-count-group">
+                                <label for="form-guests">Jumlah Tamu</label>
+                                <select id="form-guests">
+                                    <option value="1">1 Orang</option>
+                                    <option value="2">2 Orang</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Ucapan Doa Restu</label>
+                                <textarea id="form-message" rows="4" placeholder="Tuliskan ucapan selamat dan doa restu Anda..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Kirim Konfirmasi
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Right: Guestbook Board -->
+                    <div class="guestbook-card" data-aos="fade-left">
+                        <h3><i class="fa-solid fa-book-open-reader"></i> Doa Restu & Ucapan (<span id="ucapan-count">0</span>)</h3>
+                        <p class="card-subtitle">Berikut adalah doa dan ucapan manis dari sahabat & keluarga:</p>
+                        
+                        <div id="guestbook-list" class="guestbook-list">
+                            <!-- Dynamically loaded from JS (localStorage) -->
+                            <div class="guestbook-empty text-center">
+                                <i class="fa-solid fa-message-slash empty-icon"></i>
+                                <p>Belum ada ucapan. Jadilah yang pertama memberikan doa restu!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WEDDING GIFT / LOVE GIFT -->
+        <section id="hadiah" class="gift-section">
+            <div class="batik-overlay-dark"></div>
+            <div class="section-container text-center">
+                <h2 class="section-title">Kado Digital (Wedding Gift)</h2>
+                <div class="gold-divider-wrap">
+                    <div class="gold-divider"></div>
+                </div>
+                <p class="gift-intro">
+                    Doa restu Anda merupakan karunia terindah bagi kami. Namun, apabila Anda ingin memberikan tanda kasih kasih/kado digital, Anda dapat menyalurkannya melalui rekening di bawah ini:
+                </p>
+
+                <div class="gift-cards-wrapper">
+                    
+                    <!-- Bank Card 1: BCA (Reta) -->
+                    <div class="gift-card" data-aos="flip-left">
+                        <div class="card-chip"></div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="BCA" class="bank-logo">
+                        <div class="card-number-wrapper">
+                            <span class="card-label">Nomor Rekening BCA</span>
+                            <span id="norek-bca" class="card-number">8090715362</span>
+                        </div>
+                        <div class="card-holder">
+                            <span>A/N MARGARETA LAYLA PRATIWI</span>
+                            <button class="btn-copy" onclick="copyToClipboard('norek-bca', this)">
+                                <i class="fa-solid fa-copy"></i> Salin
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bank Card 2: Mandiri (Yoga) -->
+                    <div class="gift-card" data-aos="flip-right" data-aos-delay="100">
+                        <div class="card-chip"></div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Bank_Mandiri_logo_2016.svg" alt="Mandiri" class="bank-logo">
+                        <div class="card-number-wrapper">
+                            <span class="card-label">Nomor Rekening Mandiri</span>
+                            <span id="norek-mandiri" class="card-number">1370014298177</span>
+                        </div>
+                        <div class="card-holder">
+                            <span>A/N YOGA PAMUNGKAS</span>
+                            <button class="btn-copy" onclick="copyToClipboard('norek-mandiri', this)">
+                                <i class="fa-solid fa-copy"></i> Salin
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER / OUTRO -->
+        <footer class="footer-section text-center">
+            <div class="section-container">
+                <div class="ornament-bottom"><i class="fa-solid fa-seedling"></i></div>
+                <p class="outro-text">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu bagi kami sekeluarga.
+                </p>
+                <p class="outro-closing text-italic">
+                    Wassalamu’alaikum Warahmatullahi Wabarakatuh
+                </p>
+                
+                <h3 class="footer-names">Margareta & Yoga</h3>
+                <p class="javanese-footer-greet">MATUR NUWUN</p>
+                
+                <div class="footer-credit">
+                    <p>© 2026 Margareta & Yoga Wedding. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- LIGHTBOX MODAL FOR GALLERY -->
+    <div id="lightbox-modal" class="lightbox-container" aria-hidden="true" role="dialog">
+        <button id="lightbox-close" class="lightbox-close-btn" aria-label="Tutup Galeri"><i class="fa-solid fa-xmark"></i></button>
+        <button id="lightbox-prev" class="lightbox-nav-btn prev" aria-label="Foto Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+        <button id="lightbox-next" class="lightbox-nav-btn next" aria-label="Foto Selanjutnya"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lightbox-image-wrapper">
+            <img id="lightbox-img" src="" alt="Fullscreen prewedding photo">
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast-container">Teks berhasil disalin!</div>
+
+    <!-- AOS (Animate on Scroll) Library for premium scroll animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
